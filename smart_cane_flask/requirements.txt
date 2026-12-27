@@ -7,3 +7,4 @@ python-dotenv
 Flask-Login
 Flask-WTF
 gunicorn 
+simple-websocket
