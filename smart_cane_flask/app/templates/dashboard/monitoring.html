@@ -1,0 +1,131 @@
+
+{% extends "base.html" %}
+
+{% block title %}{{ _("Cane Monitoring") }} | {{ _("Smart Cane") }}{% endblock %}
+
+{% block content %}
+
+<header class="topbar">
+    <div>
+        <h1>{{ _("Cane Monitoring") }}</h1>
+        <p class="subtitle">
+            {{ _("Monitor your smart cane's device status and sensors.") }}
+        </p>
+    </div>
+
+    <div class="profile">
+        {{ current_user.full_name[0]|upper }}
+    </div>
+</header>
+
+<div class="monitoring-notice">
+    <strong>{{ _("Demo mode:") }}</strong>
+    {{ _("The physical cane is not connected. Live sensor readings are currently unavailable.") }}
+</div>
+
+<section class="monitoring-grid">
+
+    <article class="monitor-card">
+        <div class="monitor-icon">🦯</div>
+        <h3>{{ _("Device Connection") }}</h3>
+
+        {% if status.connected %}
+            <span class="monitor-status online">{{ _("Connected") }}</span>
+        {% else %}
+            <span class="monitor-status offline">{{ _("Disconnected") }}</span>
+        {% endif %}
+
+        <p>
+            {% if status.connected %}
+                {{ _("The cane is communicating with the application.") }}
+            {% else %}
+                {{ _("Waiting for a physical cane connection.") }}
+            {% endif %}
+        </p>
+    </article>
+
+    <article class="monitor-card">
+        <div class="monitor-icon">🔋</div>
+        <h3>{{ _("Battery Level") }}</h3>
+
+        {% if status.battery is not none %}
+            <div class="monitor-value">{{ status.battery }}%</div>
+            <div class="progress">
+                <div class="progress-fill"
+                     style="width: {{ status.battery }}%">
+                </div>
+            </div>
+        {% else %}
+            <div class="monitor-value unavailable">N/A</div>
+            <p>{{ _("Battery data unavailable.") }}</p>
+        {% endif %}
+    </article>
+
+    <article class="monitor-card">
+        <div class="monitor-icon">🚧</div>
+        <h3>{{ _("Obstacle Detection") }}</h3>
+
+        {% if status.connected %}
+            <div class="monitor-value">
+                {% if status.obstacle_detected %}
+                    {{ _("Obstacle detected") }}
+                {% else %}
+                    {{ _("No obstacle detected") }}
+                {% endif %}
+            </div>
+        {% else %}
+            <div class="monitor-value unavailable">
+                {{ _("Unavailable") }}
+            </div>
+            <p>{{ _("Waiting for sensor data.") }}</p>
+        {% endif %}
+    </article>
+
+    <article class="monitor-card">
+        <div class="monitor-icon">📏</div>
+        <h3>{{ _("Distance Measurement") }}</h3>
+
+        {% if status.distance is not none %}
+            <div class="monitor-value">
+                {{ status.distance }} {{ _("cm") }}
+            </div>
+        {% else %}
+            <div class="monitor-value unavailable">N/A</div>
+            <p>{{ _("No distance measurement available.") }}</p>
+        {% endif %}
+    </article>
+
+    <article class="monitor-card">
+        <div class="monitor-icon">📍</div>
+        <h3>{{ _("GPS Availability") }}</h3>
+
+        {% if status.gps_available %}
+            <span class="monitor-status online">{{ _("Available") }}</span>
+        {% else %}
+            <span class="monitor-status offline">{{ _("Unavailable") }}</span>
+        {% endif %}
+
+        <p>{{ _("GPS location data is not currently connected.") }}</p>
+    </article>
+
+    <article class="monitor-card">
+        <div class="monitor-icon">🕒</div>
+        <h3>{{ _("Last Update") }}</h3>
+
+        <div class="monitor-value">
+            {{ status.last_updated }}
+        </div>
+
+        <p>{{ _("Time this monitoring page was loaded.") }}</p>
+    </article>
+
+</section>
+
+<div class="monitoring-footer">
+    <p>
+        {{ _("Communication mode:") }}
+        <strong>{{ status.mode|upper }}</strong>
+    </p>
+</div>
+
+{% endblock %}

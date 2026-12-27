@@ -1,0 +1,93 @@
+
+{% extends "base.html" %}
+
+{% block title %}Notifications | Smart Cane{% endblock %}
+
+{% block content %}
+
+<header class="topbar">
+    <div>
+        <h1>Notifications</h1>
+        <p class="subtitle">Stay informed about your Smart Cane.</p>
+    </div>
+
+    <div class="profile">
+        {{ current_user.full_name[0]|upper }}
+    </div>
+</header>
+
+<section class="panel notifications-panel">
+
+    <div class="notifications-heading">
+        <div>
+            <h2>Your Notifications</h2>
+            <p>{{ unread_count }} unread notification(s)</p>
+        </div>
+
+        {% if unread_count > 0 %}
+        <form method="POST"
+              action="{{ url_for('notifications.mark_all_as_read') }}">
+
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+            <button type="submit" class="mark-all-button">
+                Mark all as read
+            </button>
+        </form>
+        {% endif %}
+    </div>
+
+    {% if notifications %}
+        <div class="notifications-list">
+
+            {% for notification in notifications %}
+            <article class="notification-card {% if not notification.is_read %}unread{% endif %}">
+
+                <div class="notification-icon">
+                    {% if notification.category == "emergency" %}
+                        🚨
+                    {% elif notification.category == "device" %}
+                        🦯
+                    {% else %}
+                        🔔
+                    {% endif %}
+                </div>
+
+                <div class="notification-content">
+                    <h3>{{ notification.title }}</h3>
+                    <p>{{ notification.message }}</p>
+
+                    <small>
+                        {{ notification.created_at.strftime('%Y-%m-%d %H:%M') }}
+                    </small>
+                </div>
+
+                {% if not notification.is_read %}
+                <form method="POST"
+                      action="{{ url_for('notifications.mark_as_read', notification_id=notification.id) }}">
+
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+                    <button type="submit" class="mark-read-button">
+                        Mark read
+                    </button>
+                </form>
+                {% else %}
+                    <span class="read-label">Read</span>
+                {% endif %}
+
+            </article>
+            {% endfor %}
+
+        </div>
+    {% else %}
+        <div class="empty-notifications">
+            <span>🔔</span>
+            <h3>No notifications yet</h3>
+            <p>New notifications will appear here.</p>
+        </div>
+    {% endif %}
+
+</section>
+
+{% endblock %}

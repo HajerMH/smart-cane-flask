@@ -1,0 +1,281 @@
+
+# French translations for Smart Cane.
+msgid ""
+msgstr ""
+"Project-Id-Version: Smart Cane 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-27 20:54+0100\n"
+"PO-Revision-Date: 2026-12-27 21:00+0100\n"
+"Last-Translator: Smart Cane Team\n"
+"Language: fr\n"
+"Language-Team: French\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: app/templates/base.html
+msgid "Smart Cane"
+msgstr "Canne intelligente"
+
+msgid "Dashboard"
+msgstr "Tableau de bord"
+
+msgid "Navigation"
+msgstr "Navigation"
+
+msgid "Cane Monitoring"
+msgstr "Surveillance de la canne"
+
+msgid "Emergency"
+msgstr "Urgence"
+
+msgid "Notifications"
+msgstr "Notifications"
+
+msgid "Settings"
+msgstr "Paramètres"
+
+msgid "Smart Cane Project"
+msgstr "Projet de canne intelligente"
+
+msgid "Version 1.0"
+msgstr "Version 1.0"
+
+msgid "Logout"
+msgstr "Déconnexion"
+
+msgid "Welcome back,"
+msgstr "Bon retour,"
+
+msgid "Here's your Smart Cane overview."
+msgstr "Voici un aperçu de votre canne intelligente."
+
+msgid "Language"
+msgstr "Langue"
+
+msgid "Your safety and independence matter."
+msgstr "Votre sécurité et votre autonomie sont importantes."
+
+msgid "Monitor your smart cane and manage your navigation."
+msgstr "Surveillez votre canne intelligente et gérez votre navigation."
+
+msgid "Cane connection"
+msgstr "Connexion de la canne"
+
+msgid "Disconnected"
+msgstr "Déconnectée"
+
+msgid "Physical device not connected"
+msgstr "Appareil physique non connecté"
+
+msgid "Battery level"
+msgstr "Niveau de batterie"
+
+msgid "Unavailable"
+msgstr "Indisponible"
+
+msgid "Waiting for device data"
+msgstr "En attente des données de l'appareil"
+
+msgid "Sensor status"
+msgstr "État des capteurs"
+
+msgid "Waiting for sensor connection"
+msgstr "En attente de la connexion des capteurs"
+
+msgid "GPS status"
+msgstr "État du GPS"
+
+msgid "Not connected"
+msgstr "Non connecté"
+
+msgid "Location service not started"
+msgstr "Service de localisation non démarré"
+
+msgid "Find your way safely."
+msgstr "Trouvez votre chemin en toute sécurité."
+
+msgid "Map will appear here"
+msgstr "La carte apparaîtra ici"
+
+msgid "GPS integration will be added later."
+msgstr "L'intégration du GPS sera ajoutée ultérieurement."
+
+msgid "Start Navigation"
+msgstr "Démarrer la navigation"
+
+msgid "Emergency Assistance"
+msgstr "Assistance d'urgence"
+
+msgid "Request help when needed."
+msgstr "Demandez de l'aide lorsque vous en avez besoin."
+
+msgid "Need immediate assistance?"
+msgstr "Vous avez besoin d'une assistance immédiate ?"
+
+msgid "Use the emergency button to request help."
+msgstr "Utilisez le bouton d'urgence pour demander de l'aide."
+
+msgid "SOS — Emergency"
+msgstr "SOS — Urgence"
+
+msgid "Demo only: this button does not send an alert yet."
+msgstr "Mode démonstration : ce bouton n'envoie pas encore d'alerte."
+
+msgid "Recent Activity"
+msgstr "Activité récente"
+
+msgid "Your latest system events."
+msgstr "Les derniers événements de votre système."
+
+msgid "Dashboard opened"
+msgstr "Tableau de bord ouvert"
+
+msgid "Smart Cane interface initialized."
+msgstr "Interface de la canne intelligente initialisée."
+
+msgid "System status"
+msgstr "État du système"
+
+msgid "Demo data is currently displayed."
+msgstr "Des données de démonstration sont actuellement affichées."
+
+msgid "Monitor your smart cane's device status and sensors."
+msgstr "Surveillez l'état de votre canne intelligente et de ses capteurs."
+
+msgid "Demo mode:"
+msgstr "Mode démonstration :"
+
+msgid "The physical cane is not connected. Live sensor readings are currently unavailable."
+msgstr "La canne physique n'est pas connectée. Les mesures des capteurs en temps réel sont actuellement indisponibles."
+
+msgid "Device Connection"
+msgstr "Connexion de l'appareil"
+
+msgid "Connected"
+msgstr "Connectée"
+
+msgid "The cane is communicating with the application."
+msgstr "La canne communique avec l'application."
+
+msgid "Waiting for a physical cane connection."
+msgstr "En attente de la connexion de la canne physique."
+
+msgid "Battery Level"
+msgstr "Niveau de batterie"
+
+msgid "Battery data unavailable."
+msgstr "Données de batterie indisponibles."
+
+msgid "Obstacle Detection"
+msgstr "Détection des obstacles"
+
+msgid "Obstacle detected"
+msgstr "Obstacle détecté"
+
+msgid "No obstacle detected"
+msgstr "Aucun obstacle détecté"
+
+msgid "Waiting for sensor data."
+msgstr "En attente des données des capteurs."
+
+msgid "Distance Measurement"
+msgstr "Mesure de distance"
+
+msgid "cm"
+msgstr "cm"
+
+msgid "No distance measurement available."
+msgstr "Aucune mesure de distance disponible."
+
+msgid "GPS Availability"
+msgstr "Disponibilité du GPS"
+
+msgid "Available"
+msgstr "Disponible"
+
+msgid "GPS location data is not currently connected."
+msgstr "Les données de localisation GPS ne sont pas actuellement connectées."
+
+msgid "Last Update"
+msgstr "Dernière mise à jour"
+
+msgid "Time this monitoring page was loaded."
+msgstr "Heure à laquelle cette page de surveillance a été chargée."
+
+msgid "Communication mode:"
+msgstr "Mode de communication :"
+
+msgid "GPS Navigation"
+msgstr "Navigation GPS"
+
+msgid "Find your current position and plan a route."
+msgstr "Trouvez votre position actuelle et planifiez un itinéraire."
+
+msgid "Plan your journey"
+msgstr "Planifiez votre trajet"
+
+msgid "Allow location access, then enter your destination."
+msgstr "Autorisez l'accès à votre position, puis saisissez votre destination."
+
+msgid "Get My Current Location"
+msgstr "Obtenir ma position actuelle"
+
+msgid "Destination"
+msgstr "Destination"
+
+msgid "Enter a destination or address"
+msgstr "Saisissez une destination ou une adresse"
+
+msgid "Find Route"
+msgstr "Rechercher un itinéraire"
+
+msgid "Waiting for your location."
+msgstr "En attente de votre position."
+
+msgid "Distance"
+msgstr "Distance"
+
+msgid "Estimated time"
+msgstr "Durée estimée"
+
+msgid "Important:"
+msgstr "Important :"
+
+msgid "This is a prototype. Always follow your surroundings and do not rely on this map as your only means of safe navigation."
+msgstr "Ceci est un prototype. Restez toujours attentif à votre environnement et ne vous fiez pas uniquement à cette carte pour vous déplacer en toute sécurité."
+
+msgid "Manage your account preferences."
+msgstr "Gérez les préférences de votre compte."
+
+msgid "Language Preferences"
+msgstr "Préférences linguistiques"
+
+msgid "Choose your preferred application language."
+msgstr "Choisissez la langue de votre application."
+
+msgid "Application language"
+msgstr "Langue de l'application"
+
+msgid "English"
+msgstr "Anglais"
+
+msgid "French"
+msgstr "Français"
+
+msgid "Arabic"
+msgstr "Arabe"
+
+msgid "Save Preferences"
+msgstr "Enregistrer les préférences"
+
+msgid "Account Information"
+msgstr "Informations du compte"
+
+msgid "Full name:"
+msgstr "Nom complet :"
+
+msgid "Email:"
+msgstr "Adresse e-mail :"

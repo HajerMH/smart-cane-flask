@@ -1,0 +1,124 @@
+
+{% extends "base.html" %}
+
+{% block title %}Emergency Contacts | Smart Cane{% endblock %}
+
+{% block content %}
+
+<header class="topbar">
+    <div>
+        <h1>Emergency Contacts</h1>
+        <p class="subtitle">
+            Manage people who may be contacted in an emergency.
+        </p>
+    </div>
+
+    <div class="profile">
+        {{ current_user.full_name[0]|upper }}
+    </div>
+</header>
+
+<section class="panel contacts-panel">
+    <h2>Add a trusted contact</h2>
+
+    <form method="POST"
+          action="{{ url_for('contacts.manage_contacts') }}"
+          class="contact-form">
+
+        <!-- CSRF Protection -->
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+        <label for="name">Full name</label>
+        <input
+            type="text"
+            id="name"
+            name="name"
+            maxlength="120"
+            autocomplete="name"
+            required
+        >
+
+        <label for="phone_number">Phone number</label>
+        <input
+            type="tel"
+            id="phone_number"
+            name="phone_number"
+            maxlength="30"
+            placeholder="+216 XX XXX XXX"
+            required
+        >
+
+        <label for="relationship">Relationship</label>
+        <select id="relationship" name="relationship">
+            <option value="">Select relationship</option>
+            <option value="Family">Family</option>
+            <option value="Friend">Friend</option>
+            <option value="Caregiver">Caregiver</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <label class="primary-checkbox">
+            <input type="checkbox" name="is_primary">
+            Set as primary contact
+        </label>
+
+        <button type="submit" class="primary-button">
+            Add Contact
+        </button>
+
+    </form>
+</section>
+
+<section class="panel contacts-panel">
+    <h2>Saved Contacts</h2>
+
+    {% if contacts %}
+        <div class="contacts-list">
+
+            {% for contact in contacts %}
+                <div class="contact-card">
+
+                    <div class="contact-details">
+                        <h3>{{ contact.name }}</h3>
+
+                        <p>{{ contact.phone_number }}</p>
+
+                        <small>
+                            {{ contact.relationship or "Not specified" }}
+                        </small>
+
+                        {% if contact.is_primary %}
+                            <span class="primary-label">
+                                Primary contact
+                            </span>
+                        {% endif %}
+                    </div>
+
+                    <form
+                        method="POST"
+                        action="{{ url_for('contacts.delete_contact', contact_id=contact.id) }}"
+                        onsubmit="return confirm('Delete this contact?');"
+                    >
+
+                        <!-- CSRF Protection -->
+                        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+                        <button type="submit" class="delete-contact-button">
+                            Delete
+                        </button>
+
+                    </form>
+
+                </div>
+            {% endfor %}
+
+        </div>
+    {% else %}
+        <p class="empty-contacts">
+            No emergency contacts have been added yet.
+        </p>
+    {% endif %}
+
+</section>
+
+{% endblock %}

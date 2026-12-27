@@ -1,0 +1,77 @@
+
+{% extends "base.html" %}
+
+{% block title %}Emergency History | Smart Cane{% endblock %}
+
+{% block content %}
+
+<header class="topbar">
+    <div>
+        <h1>Emergency History</h1>
+        <p class="subtitle">Review your previously recorded SOS alerts.</p>
+    </div>
+    <div class="profile">
+        {{ current_user.full_name[0]|upper }}
+    </div>
+</header>
+
+<section class="panel history-panel">
+    <div class="history-heading">
+        <div>
+            <h2>Recorded Emergency Events</h2>
+            <p>{{ events|length }} event(s) recorded</p>
+        </div>
+
+        <a href="{{ url_for('emergency.emergency_page') }}"
+           class="history-back-button">
+            Back to Emergency
+        </a>
+    </div>
+
+    {% if events %}
+        <div class="table-wrapper">
+            <table class="history-table">
+                <thead>
+                    <tr>
+                        <th>Event ID</th>
+                        <th>Type</th>
+                        <th>Date and Time</th>
+                        <th>Location</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    {% for event in events %}
+                    <tr>
+                        <td>#{{ event.id }}</td>
+                        <td>{{ event.event_type }}</td>
+                        <td>{{ event.created_at.strftime('%Y-%m-%d %H:%M:%S') }}</td>
+                        <td>
+                            {% if event.latitude is not none and event.longitude is not none %}
+                                {{ "%.5f"|format(event.latitude) }},
+                                {{ "%.5f"|format(event.longitude) }}
+                            {% else %}
+                                Not available
+                            {% endif %}
+                        </td>
+                        <td>
+                            <span class="event-status">
+                                {{ event.status|capitalize }}
+                            </span>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    {% else %}
+        <div class="empty-history">
+            <span>📋</span>
+            <h3>No emergency events yet</h3>
+            <p>Your recorded SOS events will appear here.</p>
+        </div>
+    {% endif %}
+</section>
+
+{% endblock %}

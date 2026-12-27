@@ -1,0 +1,144 @@
+
+{% extends "base.html" %}
+
+{% block title %}{{ _("Dashboard") }} | {{ _("Smart Cane") }}{% endblock %}
+
+{% block content %}
+
+<header class="topbar">
+    <div>
+        <h1>{{ _("Dashboard") }}</h1>
+        <p class="subtitle">
+            {{ _("Welcome back,") }} {{ current_user.full_name }}!
+            {{ _("Here's your Smart Cane overview.") }}
+        </p>
+    </div>
+
+    <div class="topbar-right">
+        <button class="language-button" id="languageButton">
+            🌐 {{ _("Language") }}
+        </button>
+
+        <div class="profile">
+            {{ current_user.full_name[0]|upper }}
+        </div>
+    </div>
+</header>
+
+<section class="welcome-card">
+    <div>
+        <h2>{{ _("Your safety and independence matter.") }}</h2>
+        <p>{{ _("Monitor your smart cane and manage your navigation.") }}</p>
+    </div>
+    <span class="welcome-icon">🦯</span>
+</section>
+
+<section class="stats-grid">
+
+    <article class="stat-card">
+        <div class="stat-icon">🦯</div>
+        <p>{{ _("Cane connection") }}</p>
+        <h2 class="status-warning">{{ _("Disconnected") }}</h2>
+        <small>{{ _("Physical device not connected") }}</small>
+    </article>
+
+    <article class="stat-card">
+        <div class="stat-icon">🔋</div>
+        <p>{{ _("Battery level") }}</p>
+        <h2>{{ _("Unavailable") }}</h2>
+        <small>{{ _("Waiting for device data") }}</small>
+    </article>
+
+    <article class="stat-card">
+        <div class="stat-icon">📡</div>
+        <p>{{ _("Sensor status") }}</p>
+        <h2 class="status-warning">{{ _("Unavailable") }}</h2>
+        <small>{{ _("Waiting for sensor connection") }}</small>
+    </article>
+
+    <article class="stat-card">
+        <div class="stat-icon">📍</div>
+        <p>{{ _("GPS status") }}</p>
+        <h2 class="status-warning">{{ _("Not connected") }}</h2>
+        <small>{{ _("Location service not started") }}</small>
+    </article>
+
+</section>
+
+<section class="content-grid">
+
+    <article class="panel">
+        <div class="panel-heading">
+            <div>
+                <h2>{{ _("Navigation") }}</h2>
+                <p>{{ _("Find your way safely.") }}</p>
+            </div>
+            <span>📍</span>
+        </div>
+
+        <div class="map-placeholder">
+            <span>🗺️</span>
+            <p>{{ _("Map will appear here") }}</p>
+            <small>{{ _("GPS integration will be added later.") }}</small>
+        </div>
+
+        <a href="{{ url_for('navigation.map_page') }}" class="primary-button">
+            {{ _("Start Navigation") }}
+        </a>
+    </article>
+
+    <article class="panel">
+        <div class="panel-heading">
+            <div>
+                <h2>{{ _("Emergency Assistance") }}</h2>
+                <p>{{ _("Request help when needed.") }}</p>
+            </div>
+            <span>🚨</span>
+        </div>
+
+        <div class="emergency-content">
+            <div class="emergency-icon">🆘</div>
+
+            <h3>{{ _("Need immediate assistance?") }}</h3>
+
+            <p>{{ _("Use the emergency button to request help.") }}</p>
+
+            <button class="sos-button" id="sosButton">
+                {{ _("SOS — Emergency") }}
+            </button>
+
+            <small class="warning-text">
+                {{ _("Demo only: this button does not send an alert yet.") }}
+            </small>
+        </div>
+    </article>
+
+</section>
+
+<section class="panel activity-panel">
+    <div class="panel-heading">
+        <div>
+            <h2>{{ _("Recent Activity") }}</h2>
+            <p>{{ _("Your latest system events.") }}</p>
+        </div>
+        <span>🕒</span>
+    </div>
+
+    <div class="activity-item">
+        <span class="activity-dot green"></span>
+        <div>
+            <strong>{{ _("Dashboard opened") }}</strong>
+            <p>{{ _("Smart Cane interface initialized.") }}</p>
+        </div>
+    </div>
+
+    <div class="activity-item">
+        <span class="activity-dot blue"></span>
+        <div>
+            <strong>{{ _("System status") }}</strong>
+            <p>{{ _("Demo data is currently displayed.") }}</p>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

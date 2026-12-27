@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="{{ get_locale() }}" {% if get_locale() == 'ar' %}dir="rtl"{% else %}dir="ltr"{% endif %}>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="csrf-token" content="{{ csrf_token() }}">
+
+    <title>{% block title %}{{ _("Smart Cane") }}{% endblock %}</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    {% block extra_head %}{% endblock %}
+</head>
+<body>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <span class="brand-icon">🦯</span>
+                <span>{{ _("Smart Cane") }}</span>
+            </div>
+
+            <nav>
+                <a href="/" class="nav-link active">
+                    ▦ {{ _("Dashboard") }}
+                </a>
+
+                <a href="{{ url_for('navigation.map_page') }}" class="nav-link">
+                    📍 {{ _("Navigation") }}
+                </a>
+
+                <a href="{{ url_for('device.monitoring') }}" class="nav-link">
+                    🦯 {{ _("Cane Monitoring") }}
+                </a>
+
+                <a href="{{ url_for('emergency.emergency_page') }}" class="nav-link">
+                    🚨 {{ _("Emergency") }}
+                </a>
+
+                <a href="{{ url_for('notifications.notification_page') }}" class="nav-link">
+                    <span>🔔 {{ _("Notifications") }}</span>
+
+                    {% if unread_notifications_count > 0 %}
+                        <span class="notification-badge">
+                            {{ unread_notifications_count }}
+                        </span>
+                    {% endif %}
+                </a>
+
+                <a href="{{ url_for('settings.settings_page') }}" class="nav-link">
+                    ⚙️ {{ _("Settings") }}
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>{{ _("Smart Cane Project") }}</p>
+                <small>{{ _("Version 1.0") }}</small>
+
+                <a href="{{ url_for('auth.logout') }}" class="logout-link">
+                    ↪ {{ _("Logout") }}
+                </a>
+            </div>
+
+        </aside>
+
+        <main class="main-content">
+            {% block content %}{% endblock %}
+        </main>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+    {% block extra_scripts %}{% endblock %}
+
+</body>
+</html>

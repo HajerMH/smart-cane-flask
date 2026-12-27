@@ -1,0 +1,386 @@
+# Translations template for PROJECT.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-27 20:54+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: app/templates/base.html:8 app/templates/base.html:23
+#: app/templates/dashboard/index.html:4
+#: app/templates/dashboard/monitoring.html:4
+#: app/templates/dashboard/navigation.html:4
+#: app/templates/dashboard/settings.html:4
+msgid "Smart Cane"
+msgstr ""
+
+#: app/templates/base.html:28 app/templates/dashboard/index.html:4
+#: app/templates/dashboard/index.html:10
+msgid "Dashboard"
+msgstr ""
+
+#: app/templates/base.html:32 app/templates/dashboard/index.html:73
+msgid "Navigation"
+msgstr ""
+
+#: app/templates/base.html:36 app/templates/dashboard/monitoring.html:4
+#: app/templates/dashboard/monitoring.html:10
+msgid "Cane Monitoring"
+msgstr ""
+
+#: app/templates/base.html:40
+msgid "Emergency"
+msgstr ""
+
+#: app/templates/base.html:44
+msgid "Notifications"
+msgstr ""
+
+#: app/templates/base.html:54 app/templates/dashboard/settings.html:4
+#: app/templates/dashboard/settings.html:10
+msgid "Settings"
+msgstr ""
+
+#: app/templates/base.html:59
+msgid "Smart Cane Project"
+msgstr ""
+
+#: app/templates/base.html:60
+msgid "Version 1.0"
+msgstr ""
+
+#: app/templates/base.html:63
+msgid "Logout"
+msgstr ""
+
+#: app/templates/dashboard/index.html:12
+msgid "Welcome back,"
+msgstr ""
+
+#: app/templates/dashboard/index.html:13
+msgid "Here's your Smart Cane overview."
+msgstr ""
+
+#: app/templates/dashboard/index.html:19
+msgid "Language"
+msgstr ""
+
+#: app/templates/dashboard/index.html:30
+msgid "Your safety and independence matter."
+msgstr ""
+
+#: app/templates/dashboard/index.html:31
+msgid "Monitor your smart cane and manage your navigation."
+msgstr ""
+
+#: app/templates/dashboard/index.html:40
+msgid "Cane connection"
+msgstr ""
+
+#: app/templates/dashboard/index.html:41
+#: app/templates/dashboard/monitoring.html:35
+msgid "Disconnected"
+msgstr ""
+
+#: app/templates/dashboard/index.html:42
+msgid "Physical device not connected"
+msgstr ""
+
+#: app/templates/dashboard/index.html:47
+msgid "Battery level"
+msgstr ""
+
+#: app/templates/dashboard/index.html:48 app/templates/dashboard/index.html:55
+#: app/templates/dashboard/monitoring.html:78
+#: app/templates/dashboard/monitoring.html:105
+msgid "Unavailable"
+msgstr ""
+
+#: app/templates/dashboard/index.html:49
+msgid "Waiting for device data"
+msgstr ""
+
+#: app/templates/dashboard/index.html:54
+msgid "Sensor status"
+msgstr ""
+
+#: app/templates/dashboard/index.html:56
+msgid "Waiting for sensor connection"
+msgstr ""
+
+#: app/templates/dashboard/index.html:61
+msgid "GPS status"
+msgstr ""
+
+#: app/templates/dashboard/index.html:62
+msgid "Not connected"
+msgstr ""
+
+#: app/templates/dashboard/index.html:63
+msgid "Location service not started"
+msgstr ""
+
+#: app/templates/dashboard/index.html:74
+msgid "Find your way safely."
+msgstr ""
+
+#: app/templates/dashboard/index.html:81
+msgid "Map will appear here"
+msgstr ""
+
+#: app/templates/dashboard/index.html:82
+msgid "GPS integration will be added later."
+msgstr ""
+
+#: app/templates/dashboard/index.html:86
+msgid "Start Navigation"
+msgstr ""
+
+#: app/templates/dashboard/index.html:93
+msgid "Emergency Assistance"
+msgstr ""
+
+#: app/templates/dashboard/index.html:94
+msgid "Request help when needed."
+msgstr ""
+
+#: app/templates/dashboard/index.html:102
+msgid "Need immediate assistance?"
+msgstr ""
+
+#: app/templates/dashboard/index.html:104
+msgid "Use the emergency button to request help."
+msgstr ""
+
+#: app/templates/dashboard/index.html:107
+msgid "SOS — Emergency"
+msgstr ""
+
+#: app/templates/dashboard/index.html:111
+msgid "Demo only: this button does not send an alert yet."
+msgstr ""
+
+#: app/templates/dashboard/index.html:121
+msgid "Recent Activity"
+msgstr ""
+
+#: app/templates/dashboard/index.html:122
+msgid "Your latest system events."
+msgstr ""
+
+#: app/templates/dashboard/index.html:130
+msgid "Dashboard opened"
+msgstr ""
+
+#: app/templates/dashboard/index.html:131
+msgid "Smart Cane interface initialized."
+msgstr ""
+
+#: app/templates/dashboard/index.html:138
+msgid "System status"
+msgstr ""
+
+#: app/templates/dashboard/index.html:139
+msgid "Demo data is currently displayed."
+msgstr ""
+
+#: app/templates/dashboard/monitoring.html:12
+msgid "Monitor your smart cane's device status and sensors."
+msgstr ""
+
+#: app/templates/dashboard/monitoring.html:22
+msgid "Demo mode:"
+msgstr ""
+
+#: app/templates/dashboard/monitoring.html:23
+msgid ""
+"The physical cane is not connected. Live sensor readings are currently "
+"unavailable."
+msgstr ""
+
+#: app/templates/dashboard/monitoring.html:30
+msgid "Device Connection"
+msgstr ""
+
+#: app/templates/dashboard/monitoring.html:33
+msgid "Connected"
+msgstr ""
+
+#: app/templates/dashboard/monitoring.html:40
+msgid "The cane is communicating with the application."
+msgstr ""
+
+#: app/templates/dashboard/monitoring.html:42
+msgid "Waiting for a physical cane connection."
+msgstr ""
+
+#: app/templates/dashboard/monitoring.html:49
+msgid "Battery Level"
+msgstr ""
+
+#: app/templates/dashboard/monitoring.html:60
+msgid "Battery data unavailable."
+msgstr ""
+
+#: app/templates/dashboard/monitoring.html:66
+msgid "Obstacle Detection"
+msgstr ""
+
+#: app/templates/dashboard/monitoring.html:71
+msgid "Obstacle detected"
+msgstr ""
+
+#: app/templates/dashboard/monitoring.html:73
+msgid "No obstacle detected"
+msgstr ""
+
+#: app/templates/dashboard/monitoring.html:80
+msgid "Waiting for sensor data."
+msgstr ""
+
+#: app/templates/dashboard/monitoring.html:86
+msgid "Distance Measurement"
+msgstr ""
+
+#: app/templates/dashboard/monitoring.html:90
+msgid "cm"
+msgstr ""
+
+#: app/templates/dashboard/monitoring.html:94
+msgid "No distance measurement available."
+msgstr ""
+
+#: app/templates/dashboard/monitoring.html:100
+msgid "GPS Availability"
+msgstr ""
+
+#: app/templates/dashboard/monitoring.html:103
+msgid "Available"
+msgstr ""
+
+#: app/templates/dashboard/monitoring.html:108
+msgid "GPS location data is not currently connected."
+msgstr ""
+
+#: app/templates/dashboard/monitoring.html:113
+msgid "Last Update"
+msgstr ""
+
+#: app/templates/dashboard/monitoring.html:119
+msgid "Time this monitoring page was loaded."
+msgstr ""
+
+#: app/templates/dashboard/monitoring.html:126
+msgid "Communication mode:"
+msgstr ""
+
+#: app/templates/dashboard/navigation.html:4
+#: app/templates/dashboard/navigation.html:17
+msgid "GPS Navigation"
+msgstr ""
+
+#: app/templates/dashboard/navigation.html:19
+msgid "Find your current position and plan a route."
+msgstr ""
+
+#: app/templates/dashboard/navigation.html:32
+msgid "Plan your journey"
+msgstr ""
+
+#: app/templates/dashboard/navigation.html:35
+msgid "Allow location access, then enter your destination."
+msgstr ""
+
+#: app/templates/dashboard/navigation.html:39
+msgid "Get My Current Location"
+msgstr ""
+
+#: app/templates/dashboard/navigation.html:43
+msgid "Destination"
+msgstr ""
+
+#: app/templates/dashboard/navigation.html:49
+msgid "Enter a destination or address"
+msgstr ""
+
+#: app/templates/dashboard/navigation.html:53
+msgid "Find Route"
+msgstr ""
+
+#: app/templates/dashboard/navigation.html:58
+msgid "Waiting for your location."
+msgstr ""
+
+#: app/templates/dashboard/navigation.html:63
+msgid "Distance"
+msgstr ""
+
+#: app/templates/dashboard/navigation.html:68
+msgid "Estimated time"
+msgstr ""
+
+#: app/templates/dashboard/navigation.html:74
+msgid "Important:"
+msgstr ""
+
+#: app/templates/dashboard/navigation.html:75
+msgid ""
+"This is a prototype. Always follow your surroundings and do not rely on "
+"this map as your only means of safe navigation."
+msgstr ""
+
+#: app/templates/dashboard/settings.html:11
+msgid "Manage your account preferences."
+msgstr ""
+
+#: app/templates/dashboard/settings.html:17
+msgid "Language Preferences"
+msgstr ""
+
+#: app/templates/dashboard/settings.html:18
+msgid "Choose your preferred application language."
+msgstr ""
+
+#: app/templates/dashboard/settings.html:23
+msgid "Application language"
+msgstr ""
+
+#: app/templates/dashboard/settings.html:30
+msgid "English"
+msgstr ""
+
+#: app/templates/dashboard/settings.html:35
+msgid "French"
+msgstr ""
+
+#: app/templates/dashboard/settings.html:40
+msgid "Arabic"
+msgstr ""
+
+#: app/templates/dashboard/settings.html:46
+msgid "Save Preferences"
+msgstr ""
+
+#: app/templates/dashboard/settings.html:53
+msgid "Account Information"
+msgstr ""
+
+#: app/templates/dashboard/settings.html:57
+msgid "Full name:"
+msgstr ""
+
+#: app/templates/dashboard/settings.html:62
+msgid "Email:"
+msgstr ""
+

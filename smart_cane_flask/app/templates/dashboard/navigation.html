@@ -1,0 +1,91 @@
+
+{% extends "base.html" %}
+
+{% block title %}{{ _("GPS Navigation") }} | {{ _("Smart Cane") }}{% endblock %}
+
+{% block extra_head %}
+<link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+>
+{% endblock %}
+
+{% block content %}
+
+<header class="topbar">
+    <div>
+        <h1>{{ _("GPS Navigation") }}</h1>
+        <p class="subtitle">
+            {{ _("Find your current position and plan a route.") }}
+        </p>
+    </div>
+
+    <div class="profile">
+        {{ current_user.full_name[0]|upper }}
+    </div>
+</header>
+
+<div class="navigation-layout">
+
+    <section class="panel navigation-controls">
+
+        <h2>{{ _("Plan your journey") }}</h2>
+
+        <p class="navigation-description">
+            {{ _("Allow location access, then enter your destination.") }}
+        </p>
+
+        <button id="locateButton" class="primary-button">
+            📍 {{ _("Get My Current Location") }}
+        </button>
+
+        <label for="destinationInput">
+            {{ _("Destination") }}
+        </label>
+
+        <input
+            type="text"
+            id="destinationInput"
+            placeholder="{{ _('Enter a destination or address') }}"
+        >
+
+        <button id="routeButton" class="primary-button">
+            {{ _("Find Route") }}
+        </button>
+
+        <p id="navigationMessage" class="navigation-message"
+           aria-live="polite">
+            {{ _("Waiting for your location.") }}
+        </p>
+
+        <div class="route-information">
+            <div>
+                <small>{{ _("Distance") }}</small>
+                <strong id="routeDistance">--</strong>
+            </div>
+
+            <div>
+                <small>{{ _("Estimated time") }}</small>
+                <strong id="routeDuration">--</strong>
+            </div>
+        </div>
+
+        <div class="navigation-disclaimer">
+            <strong>{{ _("Important:") }}</strong>
+            {{ _("This is a prototype. Always follow your surroundings and do not rely on this map as your only means of safe navigation.") }}
+        </div>
+
+    </section>
+
+    <section class="panel map-panel">
+        <div id="navigationMap"></div>
+    </section>
+
+</div>
+
+{% endblock %}
+
+{% block extra_scripts %}
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="{{ url_for('static', filename='js/navigation.js') }}"></script>
+{% endblock %}

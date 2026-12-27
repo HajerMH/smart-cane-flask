@@ -1,0 +1,69 @@
+
+{% extends "base.html" %}
+
+{% block title %}{{ _("Settings") }} - {{ _("Smart Cane") }}{% endblock %}
+
+{% block content %}
+
+<div class="page-header">
+    <div>
+        <h1>{{ _("Settings") }}</h1>
+        <p>{{ _("Manage your account preferences.") }}</p>
+    </div>
+</div>
+
+<div class="settings-panel">
+
+    <h2>{{ _("Language Preferences") }}</h2>
+    <p>{{ _("Choose your preferred application language.") }}</p>
+
+    <form method="POST" action="{{ url_for('settings.settings_page') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <label for="preferred_language">
+            {{ _("Application language") }}
+        </label>
+
+        <select name="preferred_language" id="preferred_language" required>
+
+            <option value="en"
+                {% if current_user.preferred_language == "en" %}selected{% endif %}>
+                {{ _("English") }}
+            </option>
+
+            <option value="fr"
+                {% if current_user.preferred_language == "fr" %}selected{% endif %}>
+                {{ _("French") }}
+            </option>
+
+            <option value="ar"
+                {% if current_user.preferred_language == "ar" %}selected{% endif %}>
+                {{ _("Arabic") }}
+            </option>
+
+        </select>
+
+        <button type="submit" class="primary-button">
+            {{ _("Save Preferences") }}
+        </button>
+
+    </form>
+
+    <div class="settings-divider"></div>
+
+    <h2>{{ _("Account Information") }}</h2>
+
+    <div class="account-info">
+        <p>
+            <strong>{{ _("Full name:") }}</strong>
+            {{ current_user.full_name }}
+        </p>
+
+        <p>
+            <strong>{{ _("Email:") }}</strong>
+            {{ current_user.email }}
+        </p>
+    </div>
+
+</div>
+
+{% endblock %}

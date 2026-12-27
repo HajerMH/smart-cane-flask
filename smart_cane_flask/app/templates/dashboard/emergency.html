@@ -1,0 +1,85 @@
+
+{% extends "base.html" %}
+
+{% block title %}Emergency Center | Smart Cane{% endblock %}
+
+{% block content %}
+
+<header class="topbar">
+    <div>
+        <h1>Emergency Center</h1>
+        <p class="subtitle">Manage emergency alerts and safety contacts.</p>
+    </div>
+    <div class="profile">
+        {{ current_user.full_name[0]|upper }}
+    </div>
+</header>
+
+<section class="panel emergency-panel">
+    <div class="emergency-heading">
+        <h2>Emergency SOS</h2>
+        <p>
+            Use this feature to prepare an emergency alert.
+        </p>
+    </div>
+
+    <div class="sos-container">
+        <div class="sos-icon">🚨</div>
+        <h3>Emergency assistance</h3>
+        <p>
+            The SOS feature will eventually send your location
+            and emergency notification to configured contacts.
+        </p>
+
+        <button id="sosButton" class="sos-button">
+            ACTIVATE SOS
+        </button>
+
+        <p id="sosMessage" aria-live="polite">
+            No emergency alert has been sent.
+        </p>
+    </div>
+</section>
+
+<section class="panel emergency-info">
+    <h2>Emergency Information</h2>
+
+    <div class="emergency-grid">
+        <div>
+            <span>Emergency contacts</span>
+            <strong>Not configured</strong>
+        </div>
+
+        <div>
+            <span>GPS location</span>
+            <strong>Not available</strong>
+        </div>
+
+        <div>
+            <span>Alert system</span>
+            <strong>Prototype</strong>
+        </div>
+    </div>
+</section>
+
+<section class="panel">
+    <h2>Emergency History</h2>
+    <p>Review your previously recorded emergency alerts.</p>
+
+    <a href="{{ url_for('emergency.emergency_history') }}"
+       class="history-back-button">
+        View Emergency History
+    </a>
+</section>
+
+<section class="panel">
+    <h2>Emergency Contacts</h2>
+    <p>Manage your trusted emergency contacts.</p>
+
+    <a href="{{ url_for('contacts.manage_contacts') }}"
+       class="history-back-button">
+        Manage Contacts
+    </a>
+</section>
+
+{% endblock %}

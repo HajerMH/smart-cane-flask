@@ -1,0 +1,280 @@
+
+# Arabic translations for Smart Cane.
+msgid ""
+msgstr ""
+"Project-Id-Version: Smart Cane 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-27 20:54+0100\n"
+"PO-Revision-Date: 2026-12-27 21:00+0100\n"
+"Last-Translator: Smart Cane Team\n"
+"Language: ar\n"
+"Language-Team: Arabic\n"
+"Plural-Forms: nplurals=6; plural=(n == 0 ? 0 : n == 1 ? 1 : n == 2 ? 2 : n % 100 >= 3 && n % 100 <= 10 ? 3 : n % 100 >= 11 && n % 100 <= 99 ? 4 : 5);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Smart Cane"
+msgstr "العصا الذكية"
+
+msgid "Dashboard"
+msgstr "لوحة التحكم"
+
+msgid "Navigation"
+msgstr "الملاحة"
+
+msgid "Cane Monitoring"
+msgstr "مراقبة العصا"
+
+msgid "Emergency"
+msgstr "الطوارئ"
+
+msgid "Notifications"
+msgstr "الإشعارات"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Smart Cane Project"
+msgstr "مشروع العصا الذكية"
+
+msgid "Version 1.0"
+msgstr "الإصدار 1.0"
+
+msgid "Logout"
+msgstr "تسجيل الخروج"
+
+msgid "Welcome back,"
+msgstr "مرحباً بعودتك،"
+
+msgid "Here's your Smart Cane overview."
+msgstr "إليك نظرة عامة على العصا الذكية الخاصة بك."
+
+msgid "Language"
+msgstr "اللغة"
+
+msgid "Your safety and independence matter."
+msgstr "سلامتك واستقلاليتك تهمّاننا."
+
+msgid "Monitor your smart cane and manage your navigation."
+msgstr "راقب عصاك الذكية وتحكّم في عملية التنقل."
+
+msgid "Cane connection"
+msgstr "اتصال العصا"
+
+msgid "Disconnected"
+msgstr "غير متصلة"
+
+msgid "Physical device not connected"
+msgstr "الجهاز الفعلي غير متصل"
+
+msgid "Battery level"
+msgstr "مستوى البطارية"
+
+msgid "Unavailable"
+msgstr "غير متوفر"
+
+msgid "Waiting for device data"
+msgstr "في انتظار بيانات الجهاز"
+
+msgid "Sensor status"
+msgstr "حالة المستشعرات"
+
+msgid "Waiting for sensor connection"
+msgstr "في انتظار اتصال المستشعرات"
+
+msgid "GPS status"
+msgstr "حالة نظام تحديد المواقع"
+
+msgid "Not connected"
+msgstr "غير متصل"
+
+msgid "Location service not started"
+msgstr "خدمة تحديد الموقع لم تبدأ بعد"
+
+msgid "Find your way safely."
+msgstr "اعثر على طريقك بأمان."
+
+msgid "Map will appear here"
+msgstr "ستظهر الخريطة هنا"
+
+msgid "GPS integration will be added later."
+msgstr "ستتم إضافة نظام تحديد المواقع لاحقاً."
+
+msgid "Start Navigation"
+msgstr "ابدأ الملاحة"
+
+msgid "Emergency Assistance"
+msgstr "المساعدة في حالات الطوارئ"
+
+msgid "Request help when needed."
+msgstr "اطلب المساعدة عند الحاجة."
+
+msgid "Need immediate assistance?"
+msgstr "هل تحتاج إلى مساعدة فورية؟"
+
+msgid "Use the emergency button to request help."
+msgstr "استخدم زر الطوارئ لطلب المساعدة."
+
+msgid "SOS — Emergency"
+msgstr "استغاثة — طوارئ"
+
+msgid "Demo only: this button does not send an alert yet."
+msgstr "للتجربة فقط: هذا الزر لا يرسل تنبيهاً حالياً."
+
+msgid "Recent Activity"
+msgstr "النشاط الأخير"
+
+msgid "Your latest system events."
+msgstr "أحدث أحداث النظام."
+
+msgid "Dashboard opened"
+msgstr "تم فتح لوحة التحكم"
+
+msgid "Smart Cane interface initialized."
+msgstr "تم تشغيل واجهة العصا الذكية."
+
+msgid "System status"
+msgstr "حالة النظام"
+
+msgid "Demo data is currently displayed."
+msgstr "يتم حالياً عرض بيانات تجريبية."
+
+msgid "Monitor your smart cane's device status and sensors."
+msgstr "راقب حالة العصا الذكية والمستشعرات الخاصة بها."
+
+msgid "Demo mode:"
+msgstr "الوضع التجريبي:"
+
+msgid "The physical cane is not connected. Live sensor readings are currently unavailable."
+msgstr "العصا الفعلية غير متصلة. قراءات المستشعرات المباشرة غير متاحة حالياً."
+
+msgid "Device Connection"
+msgstr "اتصال الجهاز"
+
+msgid "Connected"
+msgstr "متصل"
+
+msgid "The cane is communicating with the application."
+msgstr "العصا تتواصل مع التطبيق."
+
+msgid "Waiting for a physical cane connection."
+msgstr "في انتظار اتصال العصا الفعلية."
+
+msgid "Battery Level"
+msgstr "مستوى البطارية"
+
+msgid "Battery data unavailable."
+msgstr "بيانات البطارية غير متاحة."
+
+msgid "Obstacle Detection"
+msgstr "اكتشاف العوائق"
+
+msgid "Obstacle detected"
+msgstr "تم اكتشاف عائق"
+
+msgid "No obstacle detected"
+msgstr "لم يتم اكتشاف أي عائق"
+
+msgid "Waiting for sensor data."
+msgstr "في انتظار بيانات المستشعرات."
+
+msgid "Distance Measurement"
+msgstr "قياس المسافة"
+
+msgid "cm"
+msgstr "سم"
+
+msgid "No distance measurement available."
+msgstr "لا تتوفر بيانات لقياس المسافة."
+
+msgid "GPS Availability"
+msgstr "توفر نظام تحديد المواقع"
+
+msgid "Available"
+msgstr "متاح"
+
+msgid "GPS location data is not currently connected."
+msgstr "بيانات الموقع عبر نظام GPS غير متصلة حالياً."
+
+msgid "Last Update"
+msgstr "آخر تحديث"
+
+msgid "Time this monitoring page was loaded."
+msgstr "وقت تحميل صفحة المراقبة هذه."
+
+msgid "Communication mode:"
+msgstr "وضع الاتصال:"
+
+msgid "GPS Navigation"
+msgstr "الملاحة عبر GPS"
+
+msgid "Find your current position and plan a route."
+msgstr "حدد موقعك الحالي وخطط لمسارك."
+
+msgid "Plan your journey"
+msgstr "خطط لرحلتك"
+
+msgid "Allow location access, then enter your destination."
+msgstr "اسمح بالوصول إلى موقعك، ثم أدخل وجهتك."
+
+msgid "Get My Current Location"
+msgstr "تحديد موقعي الحالي"
+
+msgid "Destination"
+msgstr "الوجهة"
+
+msgid "Enter a destination or address"
+msgstr "أدخل الوجهة أو العنوان"
+
+msgid "Find Route"
+msgstr "البحث عن المسار"
+
+msgid "Waiting for your location."
+msgstr "في انتظار تحديد موقعك."
+
+msgid "Distance"
+msgstr "المسافة"
+
+msgid "Estimated time"
+msgstr "الوقت التقديري"
+
+msgid "Important:"
+msgstr "مهم:"
+
+msgid "This is a prototype. Always follow your surroundings and do not rely on this map as your only means of safe navigation."
+msgstr "هذا نموذج أولي. انتبه دائماً إلى محيطك ولا تعتمد على هذه الخريطة وحدها للتنقل بأمان."
+
+msgid "Manage your account preferences."
+msgstr "إدارة تفضيلات حسابك."
+
+msgid "Language Preferences"
+msgstr "تفضيلات اللغة"
+
+msgid "Choose your preferred application language."
+msgstr "اختر اللغة المفضلة للتطبيق."
+
+msgid "Application language"
+msgstr "لغة التطبيق"
+
+msgid "English"
+msgstr "الإنجليزية"
+
+msgid "French"
+msgstr "الفرنسية"
+
+msgid "Arabic"
+msgstr "العربية"
+
+msgid "Save Preferences"
+msgstr "حفظ التفضيلات"
+
+msgid "Account Information"
+msgstr "معلومات الحساب"
+
+msgid "Full name:"
+msgstr "الاسم الكامل:"
+
+msgid "Email:"
+msgstr "البريد الإلكتروني:"
